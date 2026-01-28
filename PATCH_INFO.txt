@@ -1,0 +1,8 @@
+PATCH: 0082
+PATCH0080 STABILITY FIX - import AgentLink in app/main.py; remove __pycache__; keep 79C scope.
+
+
+[PATCH 0081] API: Institutional Admin Upload + Multi-Agent Knowledge Linking + Agent Links (admin UI)
+
+
+[PATCH 0082] API: RAG summary fallback + consult-only link scope + delegate endpoint (/api/agents/delegate).
